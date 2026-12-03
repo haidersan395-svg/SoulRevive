@@ -1,4 +1,0 @@
-# كل لاعب عنده محاولتان للرجوع. الموت الثالث = حظر دائم.
-permanent-ban-on-third-death: true
-auto-drop-player-head: true
-spectator-on-death: true
