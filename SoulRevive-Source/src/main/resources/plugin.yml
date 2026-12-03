@@ -1,0 +1,21 @@
+name: SoulRevive
+version: 1.2.0
+main: com.nitozs0.soulrevive.SoulRevive
+api-version: '1.21'
+author: _Nitozs0
+description: Soul revival and standalone team system for Paper 1.21.11
+commands:
+  soul:
+    description: SoulRevive administration
+    usage: /soul reset <player>
+    permission: soulrevive.admin
+  team:
+    description: Create and manage teams
+    usage: /team
+  leave:
+    description: Leave your current team
+    usage: /leave team
+permissions:
+  soulrevive.admin:
+    description: SoulRevive administration
+    default: op
