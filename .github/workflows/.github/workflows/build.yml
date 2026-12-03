@@ -1,0 +1,28 @@
+name: Build SoulRevive
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: temurin
+
+      - name: Build Plugin
+        run: mvn -B -f SoulRevivePlugin-Source/pom.xml clean package
+
+      - name: Upload JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: SoulRevive-Plugin
+          path: SoulRevivePlugin-Source/target/*.jar
